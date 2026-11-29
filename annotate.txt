@@ -9370,3 +9370,4 @@ Class-Shared-0.001.0                    https://github.com/nigelhorne/Class-Shar
 Rex-LibSSH-0.006                        https://github.com/Getty/rex-libssh/issues/1
 Template-Stencil-0.15                   183644
 File-StatX-0.006                        https://github.com/Leont/file-statx/issues/1
+RmlUi-0.01                              https://github.com/haxmeister/perl-RmlUi/issues/1
