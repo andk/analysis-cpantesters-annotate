@@ -8645,7 +8645,7 @@ WebDyne-2.014                           171027
 Daje-Database-Model-0.06                https://github.com/janeskil1525/Daje-Database-Model/issues/1
 libwww-perl-6.80                        https://github.com/libwww-perl/libwww-perl/issues/491
 XS-Framework-1.6.1                      171202
-App-perlbrew-1.02                       https://github.com/gugod/App-perlbrew/issues/852
+App-perlbrew-1.03                       https://github.com/gugod/App-perlbrew/issues/852
 Business-ES-NIF-0.15                    171244
 Cron-Toolkit-0.04                       171245
 Daje-Database-Migrator-1.06             https://github.com/janeskil1525/Daje-Database-Migrator/issues/1
