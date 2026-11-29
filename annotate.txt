@@ -9367,3 +9367,4 @@ Data-Queue-Shared-0.12                  https://github.com/vividsnow/perl5-data-
 Text-ANSI-Image-0.03                    https://github.com/tecolicom/Text-ANSI-Image/issues/1
 Sereal-Decoder-7.008                    https://github.com/Sereal/Sereal/issues/352,https://github.com/Sereal/Sereal/issues/353
 Class-Shared-0.001.0                    https://github.com/nigelhorne/Class-Shared/issues/1
+Rex-LibSSH-0.006                        https://github.com/Getty/rex-libssh/issues/1
