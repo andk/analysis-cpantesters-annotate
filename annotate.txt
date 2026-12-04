@@ -9349,7 +9349,7 @@ Text-JSCalendar-0.11                    182953
 Stats-LikeR-0.3422                      https://github.com/hhg7/stats/issues/6
 Bijection-XS-0.12                       183040
 Test-Fork-0.02                          https://github.com/Perl/perl5/issues/24889,181697
-Image-ExifTool-13.55                    https://github.com/Perl/perl5/issues/25091
+Image-ExifTool-13.65                    https://github.com/Perl/perl5/issues/25091
 App-csvtool-0.05                        183417
 DBIO-SQLite-0.900007                    https://codeberg.org/dbio/dbio-sqlite/issues/3
 DBIx-Class-0.082844                     183427
