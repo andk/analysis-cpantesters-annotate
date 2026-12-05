@@ -9376,3 +9376,4 @@ CPAN-InGit-0.009                        https://github.com/nrdvana/perl-CPAN-InG
 Process-Sudo-1.001                      183683
 POSIX-At-0.01                           https://gitlab.com/PopeNobody/posix-at/-/work_items/1
 Google-Cloud-Devtools-Artifactregistry-Logging-V1-0.061 https://github.com/GoogleCloudPlatform/google-auth-library-perl/issues/50
+Pod-Coverage-More-0.007                 https://github.com/teodesian/Pod-Coverage-More/issues/45
