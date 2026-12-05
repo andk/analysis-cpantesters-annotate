@@ -9382,3 +9382,4 @@ DBIx-QuickORM-0.000034                  https://github.com/exodist/DBIx-QuickORM
 Font-TTF-1.07                           https://github.com/silnrsi/font-ttf/issues/16
 CGI-Info-1.17                           https://github.com/nigelhorne/CGI-Info/issues/43
 Crypt-FNA-0.80                          183854
+File-FStore-v0.09                       183855
