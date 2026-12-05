@@ -9338,7 +9338,7 @@ Monitoring-Sneck-Checks-0.2.0           https://github.com/VVelox/Monitoring-Sne
 App-nup-1.27                            https://github.com/tecolicom/App-nup/issues/2
 Mail-Milter-Authentication-4.20261111   https://github.com/fastmail/authentication_milter/issues/188
 Map-Tube-Generic-v0.2.1                 https://github.com/gwselke/Map-Tube-Generic/issues/1
-CallBackery-0.62.1                      https://github.com/oetiker/callbackery/issues/248
+CallBackery-0.62.2                      https://github.com/oetiker/callbackery/issues/248
 Map-Tube-Nuremberg-0.08                 https://github.com/stelim/Map-Tube-Nuremberg/issues/9
 Proc-Spawner-0.13                       182938
 ClamAV-Clamd-0.09                       182940
