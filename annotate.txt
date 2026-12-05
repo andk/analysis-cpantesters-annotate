@@ -9380,3 +9380,4 @@ Pod-Coverage-More-0.007                 https://github.com/teodesian/Pod-Coverag
 Alien-LiteRT-0.011                      https://github.com/PDLPorters/Alien-LiteRT/issues/2
 DBIx-QuickORM-0.000034                  https://github.com/exodist/DBIx-QuickORM/issues/32
 Font-TTF-1.07                           https://github.com/silnrsi/font-ttf/issues/16
+CGI-Info-1.17                           https://github.com/nigelhorne/CGI-Info/issues/43
