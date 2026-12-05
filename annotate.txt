@@ -9378,3 +9378,4 @@ POSIX-At-0.01                           https://gitlab.com/PopeNobody/posix-at/-
 Google-Cloud-Devtools-Artifactregistry-Logging-V1-0.061 https://github.com/GoogleCloudPlatform/google-auth-library-perl/issues/50
 Pod-Coverage-More-0.007                 https://github.com/teodesian/Pod-Coverage-More/issues/45
 Alien-LiteRT-0.011                      https://github.com/PDLPorters/Alien-LiteRT/issues/2
+DBIx-QuickORM-0.000034                  https://github.com/exodist/DBIx-QuickORM/issues/32
