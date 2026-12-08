@@ -9385,3 +9385,4 @@ Crypt-FNA-0.80                          183854
 File-FStore-v0.09                       183855
 Google-Api-Common-0.062                 183864
 App-pperlbrew-0.2612040                 183921
+Benchmark-Timer-0.7300                  https://github.com/coppit/benchmark-timer/issues/4
