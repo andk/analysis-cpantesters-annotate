@@ -9387,3 +9387,4 @@ Google-Api-Common-0.062                 183864
 App-pperlbrew-0.2612040                 183921
 Benchmark-Timer-0.7300                  https://github.com/coppit/benchmark-timer/issues/4
 CGI-Lingua-0.88                         https://github.com/nigelhorne/CGI-Lingua/issues/41
+CGI-ExceptionManager-0.07               https://github.com/tokuhirom/CGI-ExceptionManager/issues/3
