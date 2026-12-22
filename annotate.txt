@@ -9392,3 +9392,4 @@ Alien-LiteRT-0.014                      https://github.com/PDLPorters/Alien-Lite
 MarpaX-Languages-ECMAScript-AST-0.020   https://github.com/jddurand/MarpaX-Languages-ECMAScript-AST/issues/7,https://github.com/Perl/perl5/issues/25312
 DBD-Firebird-1.85                       https://github.com/mariuz/perl-dbd-firebird/issues/118
 File-Find-Object-0.3.9                  https://github.com/shlomif/perl-file-find-object/issues/4
+Number-WithError-LaTeX-0.10             https://github.com/tsee/p5-Number-WithError-LaTeX/issues/1
