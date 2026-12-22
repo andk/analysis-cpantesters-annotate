@@ -9394,3 +9394,4 @@ DBD-Firebird-1.85                       https://github.com/mariuz/perl-dbd-fireb
 File-Find-Object-0.3.9                  https://github.com/shlomif/perl-file-find-object/issues/4
 Number-WithError-LaTeX-0.10             https://github.com/tsee/p5-Number-WithError-LaTeX/issues/1
 PETSGI-0.003                            https://github.com/oodler577/p5-PETSGI/issues/2
+Future-AsyncAwait-0.72                  184335
