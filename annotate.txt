@@ -9391,3 +9391,4 @@ CGI-ExceptionManager-0.07               https://github.com/tokuhirom/CGI-Excepti
 Alien-LiteRT-0.014                      https://github.com/PDLPorters/Alien-LiteRT/issues/5
 MarpaX-Languages-ECMAScript-AST-0.020   https://github.com/jddurand/MarpaX-Languages-ECMAScript-AST/issues/7,https://github.com/Perl/perl5/issues/25312
 DBD-Firebird-1.85                       https://github.com/mariuz/perl-dbd-firebird/issues/118
+File-Find-Object-0.3.9                  https://github.com/shlomif/perl-file-find-object/issues/4
