@@ -9397,4 +9397,4 @@ PETSGI-0.003                            https://github.com/oodler577/p5-PETSGI/i
 Future-AsyncAwait-0.72                  184335
 Fennec-Lite-0.004                       https://github.com/Perl/perl5/issues/24888
 Test2-Tools-TypeTiny-v0.93.1            https://github.com/Perl/perl5/issues/24911
-Image-ExifTool-13.68                    184383
+Image-ExifTool-13.68                    184383,https://github.com/Perl/perl5/issues/25341
