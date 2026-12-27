@@ -9400,3 +9400,4 @@ Test2-Tools-TypeTiny-v0.93.1            https://github.com/Perl/perl5/issues/249
 Image-ExifTool-13.68                    184383,https://github.com/Perl/perl5/issues/25341
 Alien-OpenMP-0.3.10                     https://github.com/Perl-OpenMP/p5-Alien-OpenMP/issues/36
 Log-Munger-0.1.0                        https://github.com/LilithSec/Log-Munger/issues/1
+SPVM-Net-SSLeay-0.048                   https://github.com/yuki-kimoto/SPVM-Net-SSLeay/issues/204
