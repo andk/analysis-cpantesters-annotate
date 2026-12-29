@@ -9402,3 +9402,4 @@ Alien-OpenMP-0.3.10                     https://github.com/Perl-OpenMP/p5-Alien-
 Log-Munger-0.1.0                        https://github.com/LilithSec/Log-Munger/issues/1
 SPVM-Net-SSLeay-0.048                   https://github.com/yuki-kimoto/SPVM-Net-SSLeay/issues/204
 App-Git-Autofixup-0.005                 https://github.com/torbiak/git-autofixup/issues/33
+Meetup-API-0.03                         https://github.com/Corion/Meetup-API/issues/4
