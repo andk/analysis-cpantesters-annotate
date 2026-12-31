@@ -9403,3 +9403,4 @@ Log-Munger-0.1.0                        https://github.com/LilithSec/Log-Munger/
 SPVM-Net-SSLeay-0.048                   https://github.com/yuki-kimoto/SPVM-Net-SSLeay/issues/204
 App-Git-Autofixup-0.005                 https://github.com/torbiak/git-autofixup/issues/33
 Meetup-API-0.03                         https://github.com/Corion/Meetup-API/issues/4
+Ekorn-Pipeline-v0.5.3                   https://github.com/nukopian/Ekorn-Pipeline/issues/1
