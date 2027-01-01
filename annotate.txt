@@ -9408,3 +9408,4 @@ DateTime-1.70                           https://github.com/houseabsolute/DateTim
 Splunk-HEC-1.02                         https://github.com/eforbus/perl-splunk-hec/issues/1
 Logic-Relational-MCP-0.13               184518
 XML-LibXML-MoreFunctions-0.03           https://github.com/pmarguinaud/libxml2-morefunctions-perl/issues/4
+Dist-CycloneDX-v0.4.6                   https://github.com/robrwo/perl-Dist-CycloneDX/issues/4
