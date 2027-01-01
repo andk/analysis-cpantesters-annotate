@@ -9407,3 +9407,4 @@ Ekorn-Pipeline-v0.5.3                   https://github.com/nukopian/Ekorn-Pipeli
 DateTime-1.70                           https://github.com/houseabsolute/DateTime.pm/issues/161
 Splunk-HEC-1.02                         https://github.com/eforbus/perl-splunk-hec/issues/1
 Logic-Relational-MCP-0.13               184518
+XML-LibXML-MoreFunctions-0.03           https://github.com/pmarguinaud/libxml2-morefunctions-perl/issues/4
